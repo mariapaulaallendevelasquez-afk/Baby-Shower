@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f8e9e8">
+  <meta name="description" content="Una invitación especial para celebrar la llegada de Valentina.">
+  <title>Baby Shower de Valentina | Una dulce espera</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <main class="invitation">
+    <div class="topline"><span class="tiny-star">✦</span> UNA NUEVA AVENTURA ESTÁ POR COMENZAR <span class="tiny-star">✦</span></div>
+
+    <section class="hero" aria-labelledby="main-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Con mucho amor, te invitamos a celebrar</p>
+        <h1 id="main-title">Baby<br><em>Shower</em></h1>
+        <div class="name-script">Valentina</div>
+        <p class="intro">Un pequeño milagro está en camino y queremos compartir contigo la alegría de su dulce espera.</p>
+        <a class="primary-button" href="#detalles">Descubre la invitación <span>↓</span></a>
+      </div>
+
+      <div class="art-panel" aria-label="Ilustración decorativa de una luna y estrellas">
+        <div class="sun-disc"></div>
+        <div class="moon">☾</div>
+        <span class="star star-a">✦</span><span class="star star-b">✧</span>
+        <span class="star star-c">✦</span><span class="star star-d">✧</span>
+        <span class="cloud cloud-a"></span><span class="cloud cloud-b"></span>
+        <div class="bear">
+          <div class="bear-ear left"></div><div class="bear-ear right"></div>
+          <div class="bear-head"><span class="bear-eye eye-left"></span><span class="bear-eye eye-right"></span><span class="bear-muzzle"></span></div>
+          <div class="bear-body"></div><div class="bear-arm arm-left"></div><div class="bear-arm arm-right"></div>
+          <div class="bear-foot foot-left"></div><div class="bear-foot foot-right"></div>
+          <div class="bow"></div>
+        </div>
+        <div class="art-caption">esperándote<br>con el corazón</div>
+      </div>
+    </section>
+
+    <section class="quote-strip">
+      <span>“</span>
+      <p>Los sueños más bonitos llegan en los paquetes más pequeños.</p>
+      <span>”</span>
+    </section>
+
+    <section class="details" id="detalles">
+      <div class="section-heading">
+        <p class="eyebrow">Reserva este día tan especial</p>
+        <h2>¡Celebremos juntos!</h2>
+        <p>Tu compañía hará que este momento sea aún más inolvidable.</p>
+      </div>
+      <div class="detail-grid">
+        <article class="detail-card">
+          <div class="detail-icon">♡</div>
+          <p class="detail-label">FECHA</p>
+          <h3>Domingo</h3>
+          <p class="detail-main">24 de enero</p>
+          <p class="detail-muted">2027</p>
+        </article>
+        <article class="detail-card featured">
+          <div class="detail-icon">◷</div>
+          <p class="detail-label">HORA</p>
+          <h3>Desde las</h3>
+          <p class="detail-main">3:30 p. m.</p>
+          <p class="detail-muted">Te esperamos puntual</p>
+        </article>
+        <article class="detail-card">
+          <div class="detail-icon">⌖</div>
+          <p class="detail-label">LUGAR</p>
+          <h3>Jardín Magnolia</h3>
+          <p class="detail-main">Salón Primavera</p>
+          <p class="detail-muted">Puerto Maldonado, Perú</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="countdown-section">
+      <p class="eyebrow">La cuenta regresiva ha comenzado</p>
+      <h2>Falta poquito para conocernos</h2>
+      <div class="countdown" aria-live="polite">
+        <div><strong id="days">00</strong><span>DÍAS</span></div>
+        <b>:</b><div><strong id="hours">00</strong><span>HORAS</span></div>
+        <b>:</b><div><strong id="minutes">00</strong><span>MINUTOS</span></div>
+        <b>:</b><div><strong id="seconds">00</strong><span>SEGUNDOS</span></div>
+      </div>
+    </section>
+
+    <section class="rsvp" id="confirmar">
+      <div class="rsvp-decoration">✿</div>
+      <p class="eyebrow">Nos encantará contar contigo</p>
+      <h2>¿Nos acompañas?</h2>
+      <p class="rsvp-copy">Confirma tu asistencia antes del 17 de enero. ¡Estamos preparando todo con mucho cariño!</p>
+      <form id="rsvp-form">
+        <label for="guest-name">Tu nombre</label>
+        <input id="guest-name" name="guest" type="text" placeholder="Escribe tu nombre" required>
+        <label for="attendance">¿Podrás acompañarnos?</label>
+        <select id="attendance" name="attendance" required>
+          <option value="">Selecciona una opción</option>
+          <option value="¡Sí, ahí estaré!">¡Sí, ahí estaré!</option>
+          <option value="Lo siento, no podré asistir">Lo siento, no podré asistir</option>
+        </select>
+        <button class="primary-button submit-button" type="submit">Confirmar asistencia <span>♡</span></button>
+      </form>
+      <p class="form-note" id="form-message" role="status"></p>
+      <p class="small-note">Esta demostración muestra la confirmación en pantalla. Para recibir respuestas reales, conecta el formulario a un servicio de formularios o WhatsApp.</p>
+    </section>
+
+    <footer>
+      <div class="footer-flower">✿</div>
+      <p>Con cariño, la familia de Valentina</p>
+      <span>UN DÍA PARA RECORDAR · 2027</span>
+    </footer>
+  </main>
+  <canvas id="confetti-canvas" aria-hidden="true"></canvas>
+  <script src="script.js"></script>
+</body>
+</html>
